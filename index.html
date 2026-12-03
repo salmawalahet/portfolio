@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Het Salmawala — AI & Data Science Engineer</title>
+    <meta name="description" content="Portfolio of Het Salmawala — Artificial Intelligence & Data Science undergraduate specializing in ML, Generative AI, LLMs, and AI application development.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- GSAP for animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">HS<span class="accent-dot">.</span></a>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact" class="nav-cta">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <main id="main-content">
+    <section class="hero" id="hero">
+        <div class="hero-bg-grid" aria-hidden="true"></div>
+        <div class="hero-glow hero-glow-1" aria-hidden="true"></div>
+        <div class="container hero-inner">
+            <div class="hero-content">
+                <p class="hero-greeting">AI &amp; Data Science Engineer</p>
+                <h1 class="hero-name">Het Salmawala</h1>
+                <p class="hero-subtitle">4th-year B.Tech AI &amp; Data Science undergraduate at SCET, Surat. Building ML forecasting models, LLM agents, and full-stack AI applications.</p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary" id="hero-cta-projects">View My Work</a>
+                    <a href="#contact" class="btn btn-outline" id="hero-cta-contact">Get in Touch</a>
+                </div>
+                <div class="hero-contact">
+                    <a href="mailto:salmawlahet@gmail.com" class="hero-contact-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" width="15" height="15" aria-hidden="true"><path d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75"/></svg>
+                        <span>salmawlahet@gmail.com</span>
+                    </a>
+                    <span class="hero-contact-sep" aria-hidden="true">•</span>
+                    <a href="tel:+917984184329" class="hero-contact-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" width="15" height="15" aria-hidden="true"><path d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 0 1-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z"/></svg>
+                        <span>+91 7984184329</span>
+                    </a>
+                    <span class="hero-contact-sep" aria-hidden="true">•</span>
+                    <a href="https://www.linkedin.com/in/het-salmawala-4ab8a4292" target="_blank" rel="noopener noreferrer" class="hero-contact-item">
+                        <svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                        <span>LinkedIn</span>
+                    </a>
+                    <span class="hero-contact-sep" aria-hidden="true">•</span>
+                    <span class="hero-contact-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" width="15" height="15" aria-hidden="true"><path d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/><path d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z"/></svg>
+                        <span>Surat, Gujarat</span>
+                    </span>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="9.45">0</span>
+                        <span class="stat-label">CGPA</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="4">0</span>
+                        <span class="stat-label">Projects</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="3">0</span>
+                        <span class="stat-label">Internships</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-portrait-wrap">
+                <div class="hero-portrait-card">
+                    <img src="Het Salmawala.AI&amp;DS.2027.jpeg" alt="Portrait of Het Salmawala" width="300" height="340" class="hero-portrait-img" loading="eager">
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator" aria-hidden="true">
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+        <div class="container">
+            <div class="section-label">01 — About</div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <h2 class="section-heading">Background &amp; Focus</h2>
+                    <p>I'm an <strong>Artificial Intelligence &amp; Data Science</strong> undergraduate at Sarvajanik College of Engineering &amp; Technology, Surat, with a strong foundation in machine learning, data analysis, Python, Generative AI, and LLM application development.</p>
+                    <p>My experience spans AI engineering, prompt engineering, workflow automation, AI agents, and teaching AI fundamentals — gained through internships, applied projects, and classroom instruction.</p>
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <svg class="highlight-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                            <div>
+                                <span class="highlight-title">B.Tech in AI &amp; Data Science</span>
+                                <span class="highlight-desc">SCET, Surat — 9.45 CGPA (till 6th sem)</span>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <svg class="highlight-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                            <div>
+                                <span class="highlight-title">Batch 2023–2027</span>
+                                <span class="highlight-desc">Currently in 4th Year</span>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <svg class="highlight-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                            <div>
+                                <span class="highlight-title">English, Hindi, Gujarati</span>
+                                <span class="highlight-desc">Multilingual Communication</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="tech-orbit" aria-hidden="true">
+                        <div class="orbit-ring orbit-ring-1">
+                            <span class="orbit-tag" style="--angle: 0deg;">Python</span>
+                            <span class="orbit-tag" style="--angle: 33deg;">TensorFlow</span>
+                            <span class="orbit-tag" style="--angle: 66deg;">Scikit-learn</span>
+                            <span class="orbit-tag" style="--angle: 99deg;">XGBoost</span>
+                            <span class="orbit-tag" style="--angle: 132deg;">FastAPI</span>
+                            <span class="orbit-tag" style="--angle: 165deg;">React</span>
+                            <span class="orbit-tag" style="--angle: 198deg;">Next.js</span>
+                            <span class="orbit-tag" style="--angle: 231deg;">OpenCV</span>
+                            <span class="orbit-tag" style="--angle: 264deg;">MediaPipe</span>
+                            <span class="orbit-tag" style="--angle: 297deg;">Pandas</span>
+                            <span class="orbit-tag" style="--angle: 330deg;">Matplotlib</span>
+                        </div>
+                        <div class="orbit-ring orbit-ring-2">
+                            <span class="orbit-tag" style="--angle: 0deg;">LLMs</span>
+                            <span class="orbit-tag" style="--angle: 45deg;">Gemini API</span>
+                            <span class="orbit-tag" style="--angle: 90deg;">AI Agents</span>
+                            <span class="orbit-tag" style="--angle: 135deg;">NumPy</span>
+                            <span class="orbit-tag" style="--angle: 180deg;">SciPy</span>
+                            <span class="orbit-tag" style="--angle: 225deg;">Keras</span>
+                            <span class="orbit-tag" style="--angle: 270deg;">Supabase</span>
+                            <span class="orbit-tag" style="--angle: 315deg;">Seaborn</span>
+                        </div>
+                        <div class="orbit-ring orbit-ring-3">
+                            <span class="orbit-tag" style="--angle: 0deg;">SQL</span>
+                            <span class="orbit-tag" style="--angle: 60deg;">SQLite</span>
+                            <span class="orbit-tag" style="--angle: 120deg;">.NET</span>
+                            <span class="orbit-tag" style="--angle: 180deg;">JavaScript</span>
+                            <span class="orbit-tag" style="--angle: 240deg;">Git &amp; GitHub</span>
+                            <span class="orbit-tag" style="--angle: 300deg;">C / Tkinter</span>
+                        </div>
+                        <div class="orbit-center">
+                            <span>AI</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section section-alt" id="experience">
+        <div class="container">
+            <div class="section-label">02 — Experience</div>
+            <h2 class="section-heading">Professional Journey</h2>
+            <div class="timeline">
+                <div class="timeline-item" id="exp-1">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <h3 class="timeline-role">AI Assistant Developer Intern</h3>
+                                <p class="timeline-company">Param Tech</p>
+                            </div>
+                            <span class="timeline-date">May 2026 – Jul 2026</span>
+                        </div>
+                        <ul class="timeline-details">
+                            <li>Developed an AI-powered Lead Scraper to automate business lead extraction, data cleaning, and organization from public web sources.</li>
+                            <li>Contributed to the CubiCasa real-time AI project through AI integration, backend APIs, data processing, testing, and deployment.</li>
+                            <li>Integrated LLMs, REST APIs, and databases while applying prompt engineering to improve AI assistant performance and response accuracy.</li>
+                            <li>Collaborated using Git, optimized backend workflows, and participated in debugging, testing, and deployment of AI applications.</li>
+                        </ul>
+                        <div class="tech-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">Generative AI</span>
+                            <span class="tag">LLMs</span>
+                            <span class="tag">FastAPI</span>
+                            <span class="tag">REST APIs</span>
+                            <span class="tag">SQL</span>
+                            <span class="tag">Git/GitHub</span>
+                            <span class="tag">Web Scraping</span>
+                            <span class="tag">Prompt Engineering</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item" id="exp-2">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <h3 class="timeline-role">Study Intern — AI & Automation</h3>
+                                <p class="timeline-company">BharatCares (CSRBox Group) × IBM SkillsBuild × AICTE</p>
+                            </div>
+                            <span class="timeline-date">Jun 2026 – Jul 2026</span>
+                        </div>
+                        <ul class="timeline-details">
+                            <li>Completed a 6-week Study Internship focused on Artificial Intelligence, AI Automation, AI Agents, and intelligent solution development.</li>
+                            <li>Studied AI-driven workflow design, workflow orchestration, AI model and API integration, and end-to-end AI-powered systems.</li>
+                            <li>Participated in expert-led masterclasses covering AI Automation, Workflow Design, AI Integration, and Enterprise AI Trends.</li>
+                            <li>Completed a project-based learning program involving development, submission, and presentation of a final AI project.</li>
+                        </ul>
+                        <div class="tech-tags">
+                            <span class="tag">Artificial Intelligence</span>
+                            <span class="tag">AI Automation</span>
+                            <span class="tag">AI Agents</span>
+                            <span class="tag">Workflow Design</span>
+                            <span class="tag">API Integration</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item" id="exp-3">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <h3 class="timeline-role">Visiting Faculty — Fundamentals of AI</h3>
+                                <p class="timeline-company">C. C. Shah Higher Secondary School</p>
+                            </div>
+                            <span class="timeline-date">2026</span>
+                        </div>
+                        <ul class="timeline-details">
+                            <li>Delivered introductory sessions on Fundamentals of Artificial Intelligence for higher-secondary students.</li>
+                            <li>Explained core concepts of AI, Machine Learning, Generative AI, and real-world AI applications using practical examples.</li>
+                            <li>Simplified technical AI concepts into accessible, student-friendly learning material and interactive classroom activities.</li>
+                            <li>Guided students in understanding emerging AI technologies and their applications in everyday problem-solving.</li>
+                        </ul>
+                        <div class="tech-tags">
+                            <span class="tag">AI Fundamentals</span>
+                            <span class="tag">Machine Learning</span>
+                            <span class="tag">Generative AI</span>
+                            <span class="tag">Teaching</span>
+                            <span class="tag">Communication & Presentation</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+        <div class="container">
+            <div class="section-label">03 — Projects</div>
+            <h2 class="section-heading">Selected Work</h2>
+            <div class="projects-grid">
+                <div class="project-card" id="project-1">
+                    <div class="project-number">01</div>
+                    <h3 class="project-name">AI Digital Twin for Small Businesses</h3>
+                    <p class="project-desc">Built an AI decision-support platform enabling businesses to test pricing, marketing, and staffing decisions through simulated "what-if" scenarios. Trained an XGBoost time-series model (25+ engineered features) achieving 0.997 R² & 6.31% WMAPE, with Gemini LLM function-calling and SciPy optimization.</p>
+                    <div class="tech-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">FastAPI</span>
+                        <span class="tag">Next.js</span>
+                        <span class="tag">React</span>
+                        <span class="tag">XGBoost</span>
+                        <span class="tag">SciPy</span>
+                        <span class="tag">Gemini API</span>
+                        <span class="tag">SQLite</span>
+                    </div>
+                </div>
+                <div class="project-card" id="project-2">
+                    <div class="project-number">02</div>
+                    <h3 class="project-name">AutoML Prediction System</h3>
+                    <p class="project-desc">Built an automated machine learning system that compares multiple models (Logistic Regression, Decision Tree, Random Forest) with preprocessing and selects the best-performing model using F1-score and accuracy metrics.</p>
+                    <div class="tech-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">Scikit-learn</span>
+                        <span class="tag">Pandas</span>
+                    </div>
+                </div>
+                <div class="project-card" id="project-3">
+                    <div class="project-number">03</div>
+                    <h3 class="project-name">Forest Fire Detection</h3>
+                    <p class="project-desc">Developed a CNN-based computer vision system to detect forest fires from images using Conv2D and MaxPooling layers for feature extraction and image classification with TensorFlow/Keras.</p>
+                    <div class="tech-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">TensorFlow</span>
+                        <span class="tag">Keras</span>
+                        <span class="tag">CNN</span>
+                        <span class="tag">Tkinter</span>
+                    </div>
+                </div>
+                <div class="project-card" id="project-4">
+                    <div class="project-number">04</div>
+                    <h3 class="project-name">Swachh Campus 360</h3>
+                    <p class="project-desc">Contributed to a campus cleanliness platform for reporting, tracking, and resolving sanitation issues. Designed efficient data workflows, executed sentiment analysis on feedback descriptions to identify urgency, and optimized UI/UX components.</p>
+                    <div class="tech-tags">
+                        <span class="tag">.NET</span>
+                        <span class="tag">Supabase</span>
+                        <span class="tag">SQL</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">React</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section section-alt" id="skills">
+        <div class="container">
+            <div class="section-label">04 — Skills</div>
+            <h2 class="section-heading">Technical Arsenal</h2>
+            <div class="skills-grid">
+                <div class="skill-group" id="skill-group-1">
+                    <div class="skill-group-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg>
+                    </div>
+                    <h3 class="skill-group-title">AI & Data Science</h3>
+                    <div class="skill-list">
+                        <span class="skill-chip">Machine Learning</span>
+                        <span class="skill-chip">Data Preprocessing</span>
+                        <span class="skill-chip">Model Evaluation</span>
+                        <span class="skill-chip">Supervised Learning</span>
+                        <span class="skill-chip">Unsupervised Learning</span>
+                        <span class="skill-chip">Time-Series Forecasting</span>
+                    </div>
+                </div>
+                <div class="skill-group" id="skill-group-2">
+                    <div class="skill-group-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17.25 6.75L22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3l-4.5 16.5"/></svg>
+                    </div>
+                    <h3 class="skill-group-title">Programming</h3>
+                    <div class="skill-list">
+                        <span class="skill-chip">Python</span>
+                        <span class="skill-chip">C</span>
+                        <span class="skill-chip">SQL</span>
+                        <span class="skill-chip">JavaScript</span>
+                    </div>
+                </div>
+                <div class="skill-group" id="skill-group-3">
+                    <div class="skill-group-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.25 6.375c0 2.278-3.694 4.125-8.25 4.125S3.75 8.653 3.75 6.375m16.5 0c0-2.278-3.694-4.125-8.25-4.125S3.75 4.097 3.75 6.375m16.5 0v11.25c0 2.278-3.694 4.125-8.25 4.125s-8.25-1.847-8.25-4.125V6.375m16.5 3.75c0 2.278-3.694 4.125-8.25 4.125s-8.25-1.847-8.25-4.125"/></svg>
+                    </div>
+                    <h3 class="skill-group-title">Libraries & Frameworks</h3>
+                    <div class="skill-list">
+                        <span class="skill-chip">NumPy</span>
+                        <span class="skill-chip">Pandas</span>
+                        <span class="skill-chip">Matplotlib</span>
+                        <span class="skill-chip">Seaborn</span>
+                        <span class="skill-chip">Scikit-learn</span>
+                        <span class="skill-chip">XGBoost</span>
+                        <span class="skill-chip">SciPy</span>
+                        <span class="skill-chip">TensorFlow</span>
+                        <span class="skill-chip">Keras</span>
+                        <span class="skill-chip">OpenCV</span>
+                        <span class="skill-chip">MediaPipe</span>
+                    </div>
+                </div>
+                <div class="skill-group" id="skill-group-4">
+                    <div class="skill-group-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09zM18.259 8.715L18 9.75l-.259-1.035a3.375 3.375 0 00-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 002.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 002.455 2.456L21.75 6l-1.036.259a3.375 3.375 0 00-2.455 2.456zM16.894 20.567L16.5 21.75l-.394-1.183a2.25 2.25 0 00-1.423-1.423L13.5 18.75l1.183-.394a2.25 2.25 0 001.423-1.423l.394-1.183.394 1.183a2.25 2.25 0 001.423 1.423l1.183.394-1.183.394a2.25 2.25 0 00-1.423 1.423z"/></svg>
+                    </div>
+                    <h3 class="skill-group-title">Generative AI</h3>
+                    <div class="skill-list">
+                        <span class="skill-chip">LLMs</span>
+                        <span class="skill-chip">Prompt Engineering</span>
+                        <span class="skill-chip">AI Agents</span>
+                        <span class="skill-chip">AI Automation</span>
+                        <span class="skill-chip">Workflow Design</span>
+                        <span class="skill-chip">Gemini API</span>
+                    </div>
+                </div>
+                <div class="skill-group" id="skill-group-5">
+                    <div class="skill-group-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5.25 14.25h13.5m-13.5 0a3 3 0 01-3-3m3 3a3 3 0 100 6h13.5a3 3 0 100-6m-16.5-3a3 3 0 013-3h13.5a3 3 0 110 6m-16.5-3H3.75m16.5 0H20.25"/></svg>
+                    </div>
+                    <h3 class="skill-group-title">Backend & APIs</h3>
+                    <div class="skill-list">
+                        <span class="skill-chip">FastAPI</span>
+                        <span class="skill-chip">REST APIs</span>
+                        <span class="skill-chip">SQL</span>
+                        <span class="skill-chip">SQLite</span>
+                        <span class="skill-chip">Supabase</span>
+                    </div>
+                </div>
+                <div class="skill-group" id="skill-group-6">
+                    <div class="skill-group-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M11.42 15.17l-5.1-5.1M20.49 3.51L11.42 15.17m9.07-11.66a2.121 2.121 0 010 3L11.42 15.17l-5.1 5.1a2.121 2.121 0 01-3 0 2.121 2.121 0 010-3l5.1-5.1"/><path d="M3.5 21h17"/></svg>
+                    </div>
+                    <h3 class="skill-group-title">Dev Tools & Web</h3>
+                    <div class="skill-list">
+                        <span class="skill-chip">Jupyter Notebook</span>
+                        <span class="skill-chip">Google Colab</span>
+                        <span class="skill-chip">VS Code</span>
+                        <span class="skill-chip">Git & GitHub</span>
+                        <span class="skill-chip">Web Scraping</span>
+                        <span class="skill-chip">React</span>
+                        <span class="skill-chip">Next.js</span>
+                        <span class="skill-chip">.NET</span>
+                        <span class="skill-chip">Tkinter</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education & Certifications -->
+    <section class="section" id="education">
+        <div class="container">
+            <div class="section-label">05 — Education & Certifications</div>
+            <h2 class="section-heading">Academic Foundation</h2>
+            <div class="edu-grid">
+                <div class="edu-card edu-main" id="edu-main">
+                    <div class="edu-badge">B.Tech</div>
+                    <h3>Artificial Intelligence & Data Science</h3>
+                    <p class="edu-institution">Sarvajanik College of Engineering & Technology (SCET), Surat</p>
+                    <p class="edu-university">Sarvajanik University</p>
+                    <div class="edu-meta">
+                        <span class="edu-meta-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                            2023 – 2027
+                        </span>
+                        <span class="edu-meta-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                            CGPA: 9.45 / 10 (till 6th sem)
+                        </span>
+                        <span class="edu-meta-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/></svg>
+                            4th Year (Current)
+                        </span>
+                    </div>
+                </div>
+                <div class="cert-grid">
+                    <div class="cert-card" id="cert-1">
+                        <div class="cert-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4.26 10.147a60.438 60.438 0 0 0-.491 6.347A48.627 48.627 0 0 1 12 20.904a48.627 48.627 0 0 1 8.232-4.41 60.46 60.46 0 0 0-.491-6.347m-15.482 0a50.636 50.636 0 0 0-2.658-.813A59.906 59.906 0 0 1 12 3.493a59.903 59.903 0 0 1 10.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.717 50.717 0 0 1 12 13.489a50.702 50.702 0 0 1 7.74-3.342M6.75 15a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm0 0v-3.675A55.378 55.378 0 0 1 12 8.443m-7.007 11.55A5.981 5.981 0 0 0 6.75 15.75v-1.5"/></svg>
+                        </div>
+                        <span class="cert-name">NPTEL — Reinforcement Learning</span>
+                    </div>
+                    <div class="cert-card" id="cert-2">
+                        <div class="cert-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 0 0-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 0 0 3.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 0 0 3.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 0 0-3.09 3.09Z"/></svg>
+                        </div>
+                        <span class="cert-name">5-Day AI Agents Intensive Course with Google</span>
+                    </div>
+                    <div class="cert-card" id="cert-3">
+                        <div class="cert-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21a9.004 9.004 0 0 0 8.716-6.747M12 21a9.004 9.004 0 0 1-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 0 1 7.843 4.582M12 3a8.997 8.997 0 0 0-7.843 4.582m15.686 0A11.953 11.953 0 0 1 12 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0 1 21 12c0 .778-.099 1.533-.284 2.253m0 0A17.919 17.919 0 0 1 12 16.5c-3.162 0-6.133-.815-8.716-2.247m0 0A9.015 9.015 0 0 1 3 12c0-1.605.42-3.113 1.157-4.418"/></svg>
+                        </div>
+                        <span class="cert-name">AI & ML for a Sustainable Future Workshop</span>
+                    </div>
+                    <div class="cert-card" id="cert-4">
+                        <div class="cert-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.25 14.15v4.25c0 1.094-.787 2.036-1.872 2.18-2.087.277-4.216.42-6.378.42s-4.291-.143-6.378-.42c-1.085-.144-1.872-1.086-1.872-2.18v-4.25m16.5 0a2.18 2.18 0 0 0 .75-1.661V8.706c0-1.081-.768-2.015-1.837-2.175a48.114 48.114 0 0 0-3.413-.387m4.5 8.006c-.194.165-.42.295-.673.38A23.978 23.978 0 0 1 12 15.75c-2.648 0-5.195-.429-7.577-1.22a2.016 2.016 0 0 1-.673-.38m0 0A2.18 2.18 0 0 1 3 12.489V8.706c0-1.081.768-2.015 1.837-2.175a48.111 48.111 0 0 1 3.413-.387m7.5 0V5.25A2.25 2.25 0 0 0 13.5 3h-3a2.25 2.25 0 0 0-2.25 2.25v.894m7.5 0a48.667 48.667 0 0 0-7.5 0"/></svg>
+                        </div>
+                        <span class="cert-name">JPMorgan Chase & Co. Job Simulation by Forage</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-alt" id="contact">
+        <div class="container">
+            <div class="section-label">06 — Contact</div>
+            <div class="contact-content">
+                <h2 class="section-heading contact-heading">Get in Touch</h2>
+                <p class="contact-subtitle">I'm open to internship opportunities, AI projects, and collaborations. Feel free to reach out!</p>
+                <div class="contact-links">
+                    <a href="mailto:salmawlahet@gmail.com" class="contact-link" id="contact-email">
+                        <div class="contact-link-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75"/></svg>
+                        </div>
+                        <div>
+                            <span class="contact-link-label">Email</span>
+                            <span class="contact-link-value">salmawlahet@gmail.com</span>
+                        </div>
+                    </a>
+                    <a href="tel:+917984184329" class="contact-link" id="contact-phone">
+                        <div class="contact-link-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 0 1-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z"/></svg>
+                        </div>
+                        <div>
+                            <span class="contact-link-label">Phone</span>
+                            <span class="contact-link-value">+91 7984184329</span>
+                        </div>
+                    </a>
+                    <a href="https://www.linkedin.com/in/het-salmawala-4ab8a4292" target="_blank" rel="noopener noreferrer" class="contact-link" id="contact-linkedin">
+                        <div class="contact-link-icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                        </div>
+                        <div>
+                            <span class="contact-link-label">LinkedIn</span>
+                            <span class="contact-link-value">het-salmawala</span>
+                        </div>
+                    </a>
+                    <a href="https://maps.google.com/?q=Surat,Gujarat,India" target="_blank" rel="noopener noreferrer" class="contact-link" id="contact-location">
+                        <div class="contact-link-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/><path d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z"/></svg>
+                        </div>
+                        <div>
+                            <span class="contact-link-label">Location</span>
+                            <span class="contact-link-value">Surat, Gujarat, India</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p class="footer-text">Designed & Built by Het Salmawala</p>
+            <div class="footer-links">
+                <a href="mailto:salmawlahet@gmail.com">salmawlahet@gmail.com</a>
+                <span aria-hidden="true">•</span>
+                <a href="tel:+917984184329">+91 7984184329</a>
+                <span aria-hidden="true">•</span>
+                <a href="https://www.linkedin.com/in/het-salmawala-4ab8a4292" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+            <p class="footer-copy">&copy; 2026 All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
