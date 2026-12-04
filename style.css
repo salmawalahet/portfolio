@@ -336,6 +336,7 @@ strong {
 .hero-content {
     text-align: left;
     max-width: 640px;
+    min-width: 0;
 }
 
 .hero-greeting {
@@ -582,6 +583,10 @@ a.hero-contact-item:hover {
     align-items: center;
 }
 
+.about-text {
+    min-width: 0;
+}
+
 .about-text p {
     color: var(--text-secondary);
     margin-bottom: var(--space-lg);
@@ -635,12 +640,15 @@ a.hero-contact-item:hover {
     display: flex;
     align-items: center;
     justify-content: center;
+    min-width: 0;
+    width: 100%;
 }
 
 .tech-orbit {
     position: relative;
     width: 420px;
     height: 420px;
+    flex-shrink: 0;
 }
 
 .orbit-ring {
@@ -1258,7 +1266,7 @@ a.hero-contact-item:hover {
     }
 
     .hero-inner {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
         gap: var(--space-2xl);
         text-align: center;
     }
@@ -1291,12 +1299,14 @@ a.hero-contact-item:hover {
     }
     
     .about-grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
         gap: var(--space-2xl);
     }
     
     .about-visual {
         order: -1;
+        height: 360px;
+        overflow: hidden;
     }
     
     .tech-orbit {
@@ -1305,11 +1315,11 @@ a.hero-contact-item:hover {
     }
     
     .skills-grid {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
     
     .edu-grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
     }
 }
 
@@ -1408,25 +1418,29 @@ a.hero-contact-item:hover {
     }
     
     .projects-grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
     }
     
     .skills-grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
     }
     
     .contact-links {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
     }
     
     .timeline-header {
         flex-direction: column;
     }
+
+    .about-visual {
+        height: 310px;
+    }
     
     .tech-orbit {
         transform: scale(0.7);
         transform-origin: center;
-        margin: -50px 0;
+        margin: 0;
     }
 }
 
@@ -1459,9 +1473,13 @@ a.hero-contact-item:hover {
         font-size: var(--font-size-2xl);
     }
 
+    .about-visual {
+        height: 260px;
+    }
+
     .tech-orbit {
         transform: scale(0.58);
-        margin: -78px 0;
+        margin: 0;
     }
 
     .timeline {
