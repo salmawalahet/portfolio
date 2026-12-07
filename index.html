@@ -9,9 +9,9 @@
         content="Portfolio of Het Salmawala — Artificial Intelligence & Data Science undergraduate specializing in ML, Generative AI, LLMs, and AI application development.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=20261204">
+    <link rel="stylesheet" href="style.css?v=20261207">
     <!-- GSAP for animations -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
@@ -43,14 +43,21 @@
     <!-- Hero Section -->
     <main id="main-content">
         <section class="hero" id="hero">
-            <div class="hero-bg-grid" aria-hidden="true"></div>
-            <div class="hero-glow hero-glow-1" aria-hidden="true"></div>
+            <div class="hero-rings" aria-hidden="true">
+                <span class="hero-ring hero-ring-1"></span>
+                <span class="hero-ring hero-ring-2"></span>
+                <span class="hero-ring hero-ring-3"></span>
+            </div>
             <div class="container hero-inner">
                 <div class="hero-content">
-                    <p class="hero-greeting">AI &amp; Data Science Engineer</p>
-                    <h1 class="hero-name">Het Salmawala</h1>
+                    <span class="hero-pill">
+                        <span class="pill-dot" aria-hidden="true"></span>
+                        AI &amp; Data Science Engineer
+                    </span>
+                    <h1 class="hero-name">Het <span class="text-cobalt">Salmawala</span></h1>
+                    <p class="hero-rotator">Building <span class="text-cobalt" id="hero-typed-role">ML Forecasting Systems</span></p>
                     <p class="hero-subtitle">4th-year B.Tech AI &amp; Data Science undergraduate at SCET, Surat.
-                        Building ML forecasting models, LLM agents, and full-stack AI applications.</p>
+                        Designing practical machine learning pipelines, LLM agents, and full-stack AI applications.</p>
                     <div class="hero-actions">
                         <a href="#projects" class="btn btn-primary" id="hero-cta-projects">View My Work</a>
                         <a href="#contact" class="btn btn-outline" id="hero-cta-contact">Get in Touch</a>
@@ -123,16 +130,70 @@
         <!-- About Section -->
         <section class="section" id="about">
             <div class="container">
-                <div class="section-label">01 — About</div>
-                <div class="about-grid">
-                    <div class="about-text">
-                        <h2 class="section-heading">Background &amp; Focus</h2>
-                        <p>I'm an <strong>Artificial Intelligence &amp; Data Science</strong> undergraduate at
-                            Sarvajanik College of Engineering &amp; Technology, Surat, with a strong foundation in
-                            machine learning, data analysis, Python, Generative AI, and LLM application development.</p>
-                        <p>My experience spans AI engineering, prompt engineering, workflow automation, AI agents, and
-                            teaching AI fundamentals — gained through internships, applied projects, and classroom
-                            instruction.</p>
+                <div class="section-pill"><span class="pill-dot" aria-hidden="true"></span>About</div>
+                <h2 class="section-heading section-heading-split">
+                    Engineering Practical AI,<br>
+                    <span class="heading-muted">Built for Real-World Impact</span>
+                </h2>
+                <div class="about-bento">
+                    <div class="about-dark-card">
+                        <div class="dark-card-top">
+                            <span class="dark-status-pill">
+                                <span class="status-dot" aria-hidden="true"></span>
+                                Open to AI &amp; Data Science Opportunities
+                            </span>
+                            <h3 class="dark-card-title">Based in <span class="text-blue-bright">Surat, Gujarat</span></h3>
+                            <a href="#contact" class="btn btn-primary btn-sm">Get in Touch</a>
+                        </div>
+                        <div class="about-visual">
+                            <div class="tech-orbit" aria-hidden="true">
+                                <div class="orbit-ring orbit-ring-1">
+                                    <span class="orbit-tag" style="--angle: 0deg;">Python</span>
+                                    <span class="orbit-tag" style="--angle: 33deg;">TensorFlow</span>
+                                    <span class="orbit-tag" style="--angle: 66deg;">Scikit-learn</span>
+                                    <span class="orbit-tag" style="--angle: 99deg;">XGBoost</span>
+                                    <span class="orbit-tag" style="--angle: 132deg;">FastAPI</span>
+                                    <span class="orbit-tag" style="--angle: 165deg;">React</span>
+                                    <span class="orbit-tag" style="--angle: 198deg;">Next.js</span>
+                                    <span class="orbit-tag" style="--angle: 231deg;">OpenCV</span>
+                                    <span class="orbit-tag" style="--angle: 264deg;">MediaPipe</span>
+                                    <span class="orbit-tag" style="--angle: 297deg;">Pandas</span>
+                                    <span class="orbit-tag" style="--angle: 330deg;">Matplotlib</span>
+                                </div>
+                                <div class="orbit-ring orbit-ring-2">
+                                    <span class="orbit-tag" style="--angle: 0deg;">LLMs</span>
+                                    <span class="orbit-tag" style="--angle: 45deg;">Gemini API</span>
+                                    <span class="orbit-tag" style="--angle: 90deg;">AI Agents</span>
+                                    <span class="orbit-tag" style="--angle: 135deg;">NumPy</span>
+                                    <span class="orbit-tag" style="--angle: 180deg;">SciPy</span>
+                                    <span class="orbit-tag" style="--angle: 225deg;">Keras</span>
+                                    <span class="orbit-tag" style="--angle: 270deg;">Supabase</span>
+                                    <span class="orbit-tag" style="--angle: 315deg;">Seaborn</span>
+                                </div>
+                                <div class="orbit-ring orbit-ring-3">
+                                    <span class="orbit-tag" style="--angle: 0deg;">SQL</span>
+                                    <span class="orbit-tag" style="--angle: 60deg;">SQLite</span>
+                                    <span class="orbit-tag" style="--angle: 120deg;">.NET</span>
+                                    <span class="orbit-tag" style="--angle: 180deg;">JavaScript</span>
+                                    <span class="orbit-tag" style="--angle: 240deg;">Git &amp; GitHub</span>
+                                    <span class="orbit-tag" style="--angle: 300deg;">C / Tkinter</span>
+                                </div>
+                                <div class="orbit-center">
+                                    <span>AI</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-right-stack">
+                        <div class="bento-card about-bio-card">
+                            <h3 class="bento-card-title">Background &amp; Focus</h3>
+                            <p>I'm an <strong>Artificial Intelligence &amp; Data Science</strong> undergraduate at
+                                Sarvajanik College of Engineering &amp; Technology, Surat, with a strong foundation in
+                                machine learning, data analysis, Python, Generative AI, and LLM application development.</p>
+                            <p>My experience spans AI engineering, prompt engineering, workflow automation, AI agents, and
+                                teaching AI fundamentals — gained through internships, applied projects, and classroom
+                                instruction.</p>
+                        </div>
                         <div class="about-highlights">
                             <div class="highlight-item">
                                 <svg class="highlight-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
@@ -168,42 +229,16 @@
                                 </div>
                             </div>
                         </div>
-                    </div>
-                    <div class="about-visual">
-                        <div class="tech-orbit" aria-hidden="true">
-                            <div class="orbit-ring orbit-ring-1">
-                                <span class="orbit-tag" style="--angle: 0deg;">Python</span>
-                                <span class="orbit-tag" style="--angle: 33deg;">TensorFlow</span>
-                                <span class="orbit-tag" style="--angle: 66deg;">Scikit-learn</span>
-                                <span class="orbit-tag" style="--angle: 99deg;">XGBoost</span>
-                                <span class="orbit-tag" style="--angle: 132deg;">FastAPI</span>
-                                <span class="orbit-tag" style="--angle: 165deg;">React</span>
-                                <span class="orbit-tag" style="--angle: 198deg;">Next.js</span>
-                                <span class="orbit-tag" style="--angle: 231deg;">OpenCV</span>
-                                <span class="orbit-tag" style="--angle: 264deg;">MediaPipe</span>
-                                <span class="orbit-tag" style="--angle: 297deg;">Pandas</span>
-                                <span class="orbit-tag" style="--angle: 330deg;">Matplotlib</span>
-                            </div>
-                            <div class="orbit-ring orbit-ring-2">
-                                <span class="orbit-tag" style="--angle: 0deg;">LLMs</span>
-                                <span class="orbit-tag" style="--angle: 45deg;">Gemini API</span>
-                                <span class="orbit-tag" style="--angle: 90deg;">AI Agents</span>
-                                <span class="orbit-tag" style="--angle: 135deg;">NumPy</span>
-                                <span class="orbit-tag" style="--angle: 180deg;">SciPy</span>
-                                <span class="orbit-tag" style="--angle: 225deg;">Keras</span>
-                                <span class="orbit-tag" style="--angle: 270deg;">Supabase</span>
-                                <span class="orbit-tag" style="--angle: 315deg;">Seaborn</span>
-                            </div>
-                            <div class="orbit-ring orbit-ring-3">
-                                <span class="orbit-tag" style="--angle: 0deg;">SQL</span>
-                                <span class="orbit-tag" style="--angle: 60deg;">SQLite</span>
-                                <span class="orbit-tag" style="--angle: 120deg;">.NET</span>
-                                <span class="orbit-tag" style="--angle: 180deg;">JavaScript</span>
-                                <span class="orbit-tag" style="--angle: 240deg;">Git &amp; GitHub</span>
-                                <span class="orbit-tag" style="--angle: 300deg;">C / Tkinter</span>
-                            </div>
-                            <div class="orbit-center">
-                                <span>AI</span>
+                        <div class="bento-card about-focus-card">
+                            <h3 class="bento-card-title">Interests &amp; Strengths</h3>
+                            <div class="tech-tags">
+                                <span class="tag">AI Research</span>
+                                <span class="tag">Data Analytics</span>
+                                <span class="tag">Competitive Programming</span>
+                                <span class="tag">AI Agents</span>
+                                <span class="tag">Leadership &amp; Mentoring</span>
+                                <span class="tag">Teaching</span>
+                                <span class="tag">Problem Solving</span>
                             </div>
                         </div>
                     </div>
@@ -214,7 +249,7 @@
         <!-- Experience Section -->
         <section class="section section-alt" id="experience">
             <div class="container">
-                <div class="section-label">02 — Experience</div>
+                <div class="section-pill"><span class="pill-dot" aria-hidden="true"></span>Experience</div>
                 <h2 class="section-heading">Professional Journey</h2>
                 <div class="timeline">
                     <div class="timeline-item" id="exp-1">
@@ -315,7 +350,7 @@
         <!-- Projects Section -->
         <section class="section" id="projects">
             <div class="container">
-                <div class="section-label">03 — Projects</div>
+                <div class="section-pill"><span class="pill-dot" aria-hidden="true"></span>Projects</div>
                 <h2 class="section-heading">Selected Work</h2>
                 <div class="projects-grid">
                     <div class="project-card" id="project-1">
@@ -383,7 +418,7 @@
         <!-- Skills Section -->
         <section class="section section-alt" id="skills">
             <div class="container">
-                <div class="section-label">04 — Skills</div>
+                <div class="section-pill"><span class="pill-dot" aria-hidden="true"></span>Skills</div>
                 <h2 class="section-heading">Technical Arsenal</h2>
                 <div class="skills-grid">
                     <div class="skill-group" id="skill-group-1">
@@ -500,7 +535,7 @@
         <!-- Education & Certifications -->
         <section class="section" id="education">
             <div class="container">
-                <div class="section-label">05 — Education & Certifications</div>
+                <div class="section-pill"><span class="pill-dot" aria-hidden="true"></span>Education &amp; Certifications</div>
                 <h2 class="section-heading">Academic Foundation</h2>
                 <div class="edu-grid">
                     <div class="edu-card edu-main" id="edu-main">
@@ -582,7 +617,7 @@
         <!-- Contact Section -->
         <section class="section section-alt" id="contact">
             <div class="container">
-                <div class="section-label">06 — Contact</div>
+                <div class="section-pill"><span class="pill-dot" aria-hidden="true"></span>Contact</div>
                 <div class="contact-content">
                     <h2 class="section-heading contact-heading">Get in Touch</h2>
                     <p class="contact-subtitle">I'm open to internship opportunities, AI projects, and collaborations.
@@ -661,7 +696,7 @@
         </div>
     </footer>
 
-    <script src="script.js?v=20261204"></script>
+    <script src="script.js?v=20261207"></script>
 </body>
 
 </html>

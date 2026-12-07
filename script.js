@@ -71,39 +71,45 @@ document.addEventListener('DOMContentLoaded', () => {
         const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
         if (prefersReducedMotion) {
             // Just reveal everything instantly
-            gsap.set('.hero-greeting, .hero-name, .hero-subtitle, .hero-actions, .hero-contact, .hero-stats, .hero-portrait-wrap', {
+            gsap.set('.hero-pill, .hero-name, .hero-rotator, .hero-subtitle, .hero-actions, .hero-contact, .hero-stats, .hero-portrait-wrap', {
                 opacity: 1
             });
             return;
         }
 
         // ——— Hero Entrance ———
-        const heroTl = gsap.timeline({ delay: 0.2 });
+        const heroTl = gsap.timeline({ delay: 0.15 });
 
         heroTl
-            .to('.hero-greeting', {
+            .to('.hero-pill', {
                 opacity: 1,
                 y: 0,
-                duration: 0.5,
+                duration: 0.45,
                 ease: 'power2.out'
             })
             .fromTo('.hero-name', {
                 opacity: 0,
-                y: 24,
+                y: 22,
                 clipPath: 'inset(100% 0 0 0)'
             }, {
                 opacity: 1,
                 y: 0,
                 clipPath: 'inset(0% 0 0 0)',
-                duration: 0.7,
+                duration: 0.65,
                 ease: 'power3.out'
-            }, '-=0.25')
-            .to('.hero-subtitle', {
+            }, '-=0.2')
+            .to('.hero-rotator', {
                 opacity: 1,
                 y: 0,
                 duration: 0.45,
                 ease: 'power2.out'
             }, '-=0.35')
+            .to('.hero-subtitle', {
+                opacity: 1,
+                y: 0,
+                duration: 0.45,
+                ease: 'power2.out'
+            }, '-=0.3')
             .to('.hero-actions', {
                 opacity: 1,
                 y: 0,
@@ -127,14 +133,15 @@ document.addEventListener('DOMContentLoaded', () => {
                 y: 0,
                 duration: 0.65,
                 ease: 'power2.out'
-            }, 0.35);
+            }, 0.3);
 
         // Set initial states for hero elements that use "to" tweens
-        gsap.set('.hero-greeting', { opacity: 0, y: 16 });
-        gsap.set('.hero-subtitle', { opacity: 0, y: 16 });
-        gsap.set('.hero-actions', { opacity: 0, y: 16 });
-        gsap.set('.hero-contact', { opacity: 0, y: 16 });
-        gsap.set('.hero-stats', { opacity: 0, y: 16 });
+        gsap.set('.hero-pill', { opacity: 0, y: 14 });
+        gsap.set('.hero-rotator', { opacity: 0, y: 14 });
+        gsap.set('.hero-subtitle', { opacity: 0, y: 14 });
+        gsap.set('.hero-actions', { opacity: 0, y: 14 });
+        gsap.set('.hero-contact', { opacity: 0, y: 14 });
+        gsap.set('.hero-stats', { opacity: 0, y: 14 });
         gsap.set('.hero-portrait-wrap', { opacity: 0, y: 20 });
 
         // ——— Stat Counter Animation ———
@@ -156,15 +163,15 @@ document.addEventListener('DOMContentLoaded', () => {
             });
         });
 
-        // ——— Section Labels ———
-        gsap.utils.toArray('.section-label').forEach(label => {
+        // ——— Section Pills ———
+        gsap.utils.toArray('.section-pill').forEach(label => {
             gsap.fromTo(label, {
                 opacity: 0,
-                x: -20
+                y: 12
             }, {
                 opacity: 1,
-                x: 0,
-                duration: 0.5,
+                y: 0,
+                duration: 0.45,
                 ease: 'power2.out',
                 clearProps: 'transform,opacity',
                 scrollTrigger: {
@@ -194,34 +201,34 @@ document.addEventListener('DOMContentLoaded', () => {
             });
         });
 
-        // ——— About Section ———
-        gsap.fromTo('.about-text', {
+        // ——— About Bento ———
+        gsap.fromTo('.about-dark-card', {
             opacity: 0,
-            x: -30
+            y: 24
         }, {
             opacity: 1,
-            x: 0,
-            duration: 0.7,
+            y: 0,
+            duration: 0.65,
             ease: 'power2.out',
             clearProps: 'transform,opacity',
             scrollTrigger: {
-                trigger: '.about-grid',
+                trigger: '.about-bento',
                 start: 'top 90%',
                 once: true
             }
         });
 
-        gsap.fromTo('.about-visual', {
+        gsap.fromTo('.about-bio-card', {
             opacity: 0,
-            x: 30
+            y: 24
         }, {
             opacity: 1,
-            x: 0,
-            duration: 0.7,
+            y: 0,
+            duration: 0.65,
             ease: 'power2.out',
             clearProps: 'transform,opacity',
             scrollTrigger: {
-                trigger: '.about-grid',
+                trigger: '.about-bento',
                 start: 'top 90%',
                 once: true
             }
@@ -365,9 +372,29 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     } else {
         // Fallback: reveal everything if GSAP isn't loaded
-        document.querySelectorAll('.hero-greeting, .hero-name, .hero-subtitle, .hero-actions, .hero-contact, .hero-stats, .hero-portrait-wrap').forEach(el => {
+        document.querySelectorAll('.hero-pill, .hero-name, .hero-rotator, .hero-subtitle, .hero-actions, .hero-contact, .hero-stats, .hero-portrait-wrap').forEach(el => {
             el.style.opacity = '1';
         });
+    }
+
+    // ——— Rotating Role Text (respects reduced motion) ———
+    const typedRoleEl = document.getElementById('hero-typed-role');
+    if (typedRoleEl && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        const roles = [
+            'ML Forecasting Systems',
+            'LLM Agents & Automation',
+            'Computer Vision Models',
+            'Full-Stack AI Apps'
+        ];
+        let roleIndex = 0;
+        setInterval(() => {
+            roleIndex = (roleIndex + 1) % roles.length;
+            typedRoleEl.style.opacity = '0';
+            setTimeout(() => {
+                typedRoleEl.textContent = roles[roleIndex];
+                typedRoleEl.style.opacity = '1';
+            }, 220);
+        }, 3200);
     }
 
     // ——— Smooth Scroll for Anchor Links ———
